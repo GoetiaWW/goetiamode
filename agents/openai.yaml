@@ -1,0 +1,4 @@
+interface:
+  display_name: "GoetiaMode"
+  short_description: "Development and orchestration"
+  default_prompt: "Use $goetiamode to plan, implement and verify this change."
