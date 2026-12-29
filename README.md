@@ -21,10 +21,11 @@
 
 | What you need | Codex | Claude Code |
 | --- | --- | --- |
+| Browse commands and links with [Goetia List](https://github.com/GoetiaWW/goetialist) | `$goetialist` | `/goetialist` |
 | List installed Goetia skills and flag missing files | `$goetiamode skills` | `/goetiamode skills` |
 | Find blockers in the current project's changes | `$goetiamode quick .` | `/goetiamode quick .` |
 
-Both prompts are read-only. The first checks local skill files. The second reviews existing project evidence and suggests a full check. Neither runs the project or certifies a release.
+All three prompts are read-only. Goetia List is a separate skill. GoetiaMode can check local skill files or review existing project evidence and suggest a full check. Neither skill runs the project or certifies a release during these checks.
 
 ## A booking off by one day
 
@@ -65,9 +66,14 @@ Provide [SKILL.md](./SKILL.md) as instructions with the relevant project context
 <p align="center"><img src="./assets/thread.png" width="460" alt=""></p>
 
 <p align="center">
+  <a href="https://github.com/GoetiaWW/goetialist">Goetia&nbsp;List</a> &nbsp; &nbsp;
   <strong>GoetiaMode</strong> &nbsp; &nbsp;
-  <a href="https://github.com/GoetiaWW/goetiaui">GoetiaUI</a> &nbsp; &nbsp;
   <a href="https://github.com/GoetiaWW/goetiasec">GoetiaSec</a> &nbsp; &nbsp;
   <a href="https://github.com/GoetiaWW/goetiaspeed">GoetiaSpeed</a> &nbsp; &nbsp;
-  <a href="https://github.com/GoetiaWW/goetia-preflight">Goetia&nbsp;Preflight</a>
+  <a href="https://github.com/GoetiaWW/goetia-preflight">Goetia&nbsp;Preflight</a><br>
+  <a href="https://github.com/GoetiaWW/goetiaui">GoetiaUI</a> &nbsp; &nbsp;
+  <a href="https://github.com/GoetiaWW/goetia-ux">Goetia&nbsp;UX</a> &nbsp; &nbsp;
+  <a href="https://github.com/GoetiaWW/goetiapixel">Goetia&nbsp;Pixel</a> &nbsp; &nbsp;
+  <a href="https://github.com/GoetiaWW/goetiapill">Goetia&nbsp;Pill</a> &nbsp; &nbsp;
+  <a href="https://github.com/GoetiaWW/goetiacut">GoetiaCut</a>
 </p>
