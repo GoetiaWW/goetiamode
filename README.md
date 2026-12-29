@@ -17,6 +17,15 @@
   <a href="./SKILL.md"><img width="124" src="./assets/read.png" alt="Read skill instructions"></a>
 </p>
 
+## Quick checks
+
+| What you need | Codex | Claude Code |
+| --- | --- | --- |
+| List installed Goetia skills and flag missing files | `$goetiamode skills` | `/goetiamode skills` |
+| Find blockers in the current project's changes | `$goetiamode quick .` | `/goetiamode quick .` |
+
+Both prompts are read-only. The first checks local skill files. The second reviews existing project evidence and suggests a full check. Neither runs the project or certifies a release.
+
 ## A booking off by one day
 
 A customer changes a booking date. Trace the change from the form to the calendar, check the time zone at each step and reproduce the bug before editing.
